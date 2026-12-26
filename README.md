@@ -107,3 +107,10 @@ reports what is in place without changing anything.
   them.
 - `selftest.py` uses at most four worker processes for about a second each.
   It is a function check, not a benchmark of the node.
+
+## Licence
+
+Code: [PolyForm Noncommercial 1.0.0](LICENSE). Documentation and recorded data: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+You may use, change and share this for any noncommercial purpose. You may not sell it or use it commercially.
+
+Versions published before 2026-12-26 were released under the Mozilla Public License 2.0 (code) and CC BY 4.0 (documentation), and copies of them keep that licence.
